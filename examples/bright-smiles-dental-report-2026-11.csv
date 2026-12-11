@@ -1,0 +1,13 @@
+month,campaign,source,impressions,clicks,ctr_pct,spend,conversions,cpa,revenue,roas,sessions
+2026-11,Search - Dental Implants (Google Ads),google_ads,12000,600,5.00,1800.00,60.0,30.00,9000.00,5.00,0
+2026-11,Lead Gen - Implants (Meta Ads),meta_ads,25000,500,2.00,1000.00,50.0,20.00,6000.00,6.00,0
+2026-11,Search - Teeth Whitening (Google Ads),google_ads,8000,320,4.00,640.00,32.0,20.00,3200.00,5.00,0
+2026-11,Retargeting - Website Visitors (Meta Ads),meta_ads,10000,300,3.00,450.00,30.0,15.00,3600.00,8.00,0
+2026-11,Video Views - Clinic Tour (Meta Ads),meta_ads,40000,400,1.00,400.00,0.0,,0.00,0.00,0
+2026-11,Display - Remarketing (Google Ads),google_ads,20000,200,1.00,300.00,0.0,,0.00,0.00,0
+2026-11,Organic Search (Google Analytics 4),ga4,0,0,,0.00,48.0,0.00,4800.00,,3200
+2026-11,Direct (Google Analytics 4),ga4,0,0,,0.00,22.0,0.00,2200.00,,1100
+2026-11,Referral (Google Analytics 4),ga4,0,0,,0.00,6.0,0.00,600.00,,600
+2026-11,dental implants cost (Google Search Console),search_console,10400,505,4.86,0.00,0.0,,0.00,,0
+2026-11,dentist near me (Google Search Console),search_console,15800,960,6.08,0.00,0.0,,0.00,,0
+2026-11,TOTAL (paid channels),,115000,2320,2.02,4590.00,172.0,26.69,21800.00,4.75,4900
